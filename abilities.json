@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "name": "Dash",
+        "desc": "Quick forward burst.",
+        "type": "active",
+        "cost": 5
+    },
+    {
+        "id": 2,
+        "name": "Teleport",
+        "desc": "Instant location swap.",
+        "type": "passive",
+        "cost": 10
+    },
+    {
+        "id": 3,
+        "name": "Double Jump",
+        "desc": "Leap mid-air.",
+        "type": "active",
+        "cost": 5
+    },
+    {
+        "id": 4,
+        "name": "Shield",
+        "desc": "Blocks incoming damage.",
+        "type": "active",
+        "cost": 15
+    },
+    {
+        "id": 5,
+        "name": "Fireball",
+        "desc": "Shoots a burning projectile.",
+        "type": "passive",
+        "cost": 50
+    }
+
+]
