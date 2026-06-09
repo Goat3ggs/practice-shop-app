@@ -268,3 +268,5 @@ boughtAbilities.addEventListener("click", (e) => {
 });
 
 loadProfile();
+
+// Test pentru lucrul pe ramuri
